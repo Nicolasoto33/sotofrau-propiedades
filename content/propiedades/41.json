@@ -64,7 +64,7 @@
   "banos": 1,
   "imagen": "/propiedades/41/1.jpeg",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 11.",
   "operacion": "Venta",
   "dormitorios": 1,
