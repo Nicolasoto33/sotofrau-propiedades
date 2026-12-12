@@ -58,7 +58,7 @@
   "banos": 2,
   "imagen": "/propiedades/42/3.png",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 25",
   "operacion": "Venta",
   "dormitorios": 2,
