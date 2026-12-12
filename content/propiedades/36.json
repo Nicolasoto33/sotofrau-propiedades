@@ -52,7 +52,7 @@
   "banos": 2,
   "imagen": "/propiedades/36/1.jpeg",
   "tipoPropiedad": "Oficina",
-  "publicada": true,
+  "publicada": false,
   "piso": "",
   "operacion": "Arriendo",
   "titulo": "Arriendo Oficina Comercial en 1 Norte Viña del Mar  ",
