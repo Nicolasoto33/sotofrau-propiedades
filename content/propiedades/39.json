@@ -58,7 +58,7 @@
   "banos": 2,
   "imagen": "/propiedades/39/1.jpg",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 10.",
   "operacion": "Venta",
   "dormitorios": 2,
