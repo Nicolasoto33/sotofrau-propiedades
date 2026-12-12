@@ -4,7 +4,7 @@
   "areasComunes": [
     "🌳 Jardines y áreas verdes bien mantenidos"
   ],
-  "estado": "disponible",
+  "estado": "vendida",
   "precio": "$118.000.000",
   "gastosComunes": "Entre $80.000 y $100.000 mensuales aprox.",
   "caracteristicas": [
@@ -37,7 +37,7 @@
   "banos": 1,
   "imagen": "/propiedades/55/2.png",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 5.",
   "operacion": "Venta",
   "dormitorios": 2,
