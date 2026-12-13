@@ -1,0 +1,67 @@
+{
+  "superficie": "65 m² totales. 60 m² útiles.",
+  "areasComunes": [
+    "🏊 Piscina interior.",
+    "💪 Gimnasio.",
+    "🎉 Salón multiuso y de eventos.",
+    "🧺 Lavandería.",
+    "🚗 Estacionamientos de visita."
+  ],
+  "estado": "disponible",
+  "precio": "$600.000 mensuales.",
+  "gastosComunes": "$86.000 mensuales, incluyen agua caliente.",
+  "caracteristicas": [
+    "🛏️ 2 dormitorios con clósets.",
+    "🚿 2 baños.",
+    "📐 65 m² totales y 60 m² útiles.",
+    "🏢 Ubicado en el cuarto piso.",
+    "🛋️ Se arrienda semiamoblado.",
+    "🪟 Terraza cerrada con vista despejada.",
+    "🍳 Cocina integrada equipada con encimera, horno, campana y refrigerador.",
+    "🧺 Conexión para lavadora.",
+    "🚗 1 estacionamiento.",
+    "📦 1 bodega.",
+    "🚫 No se aceptan mascotas."
+  ],
+  "bodegas": 1,
+  "descripcion": [
+    "Vive a pasos de estación Miramar, con transporte, comercio y servicios cerca de casa. Este departamento semiamoblado en el sector Álvarez combina una ubicación céntrica con terraza cerrada, estacionamiento y bodega.\n\nUbicado en el cuarto piso, cuenta con 65 m² totales y 60 m² útiles. Dispone de dos dormitorios con clósets, dos baños y un living complementado por una terraza cerrada con vista despejada, un espacio para descansar y disfrutar durante el año.\n\nLa cocina integrada está equipada con encimera, horno, campana y refrigerador. Además, cuenta con conexión para lavadora, facilitando la organización de las tareas diarias.\n\nEl edificio ofrece piscina interior, gimnasio, salón multiuso y de eventos, lavandería y estacionamientos de visita. Dispone de ascensores, conserjería y seguridad las 24 horas.\n\nCon agua caliente incluida en los gastos comunes y buena conectividad con el centro de Viña del Mar, es una alternativa cómoda para tu próximo hogar. Contacta a Soto Frau Propiedades y coordina tu visita."
+  ],
+  "fotos": [
+    "/propiedades/71/1-c22d5579-b3be-43c0-b420-6434e5e612d8.png",
+    "/propiedades/71/2-79c4f11f-98fa-4a31-a076-ba37aad44b9b.png",
+    "/propiedades/71/3-a544d0c7-9c23-462b-a921-d6c258a532cd.png",
+    "/propiedades/71/4-1a73b2ef-27b0-4f61-b007-2b68e4bae9b9.png",
+    "/propiedades/71/5-c4f42471-3a6f-4750-8dab-76c83995e0b6.png",
+    "/propiedades/71/6-3dfc1848-39b6-4d06-81b2-4308a9b2a5e3.png",
+    "/propiedades/71/7-a60df394-1d74-4ffd-a450-627b65e09d32.png",
+    "/propiedades/71/8-dac3b266-0cad-483f-bd9d-788b940f1c4d.png",
+    "/propiedades/71/9-d7272a55-09e8-4fbd-b87d-12fa0c3c4c9b.png",
+    "/propiedades/71/10-e092995d-f0ef-4aed-8a11-a732ed98a848.png"
+  ],
+  "direccion": "Sector Álvarez.",
+  "requisitos": [
+    "Ingresos mensuales acreditables de al menos $1.800.000, equivalentes a tres veces el canon.  Contrato de trabajo.  Tres últimas liquidaciones de sueldo.  Certificado DICOM."
+  ],
+  "whatsapp": "Hola, vi en Soto Frau Propiedades el departamento semiamoblado en arriendo en el sector Álvarez, a pasos de Metro Miramar, por $600.000 mensuales más gastos comunes, con 2 dormitorios, 2 baños, terraza cerrada, estacionamiento y bodega. Me gustaría recibir más información y coordinar una visita.",
+  "estacionamientos": 1,
+  "banos": 2,
+  "imagen": "/propiedades/71/1-c22d5579-b3be-43c0-b420-6434e5e612d8.png",
+  "tipoPropiedad": "Departamento",
+  "publicada": true,
+  "piso": "Piso 4.",
+  "operacion": "Arriendo",
+  "dormitorios": 2,
+  "titulo": "Departamento semiamoblado en arriendo a pasos de Metro Miramar, Viña del Mar · 2 dormitorios, 2 baños, estacionamiento y bodega",
+  "id": 71,
+  "mascotas": "Permitidas",
+  "estadoTexto": "Disponible",
+  "ubicacion": "Sector Álvarez · Viña del Mar.",
+  "totalMensual": "$686.000, incluyendo arriendo y gastos comunes.",
+  "conectividad": [
+    "🚇 A pasos de estación Miramar.",
+    "🚌 Acceso a transporte público.",
+    "🛍️ Cercano a comercio y servicios.",
+    "🏙️ Buena conectividad con el centro de Viña del Mar."
+  ]
+}

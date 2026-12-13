@@ -1,0 +1,58 @@
+{
+  "superficie": "56 m² totales.",
+  "areasComunes": [
+    "🏊 Piscina.",
+    "🔥 Quinchos.",
+    "💪 Gimnasio equipado.",
+    "🧺 Lavandería.",
+    "🌳 Áreas verdes.",
+    "🛝 Juegos infantiles.",
+    "🎉 Sala multiuso."
+  ],
+  "estado": "disponible",
+  "precio": "$105.000.000",
+  "gastosComunes": "Entre $70.000 y $80.000 mensuales aprox.",
+  "caracteristicas": [
+    "🛏️ 2 dormitorios luminosos.",
+    "🚿 1 baño completo.",
+    "📐 56 m² totales.",
+    "🏢 Ubicado en primer piso.",
+    "🐾 Se permiten mascotas.",
+    "Sin estacionamiento ni bodega."
+  ],
+  "descripcion": [
+    "Vive en el centro de Viña del Mar, con transporte, comercio y servicios cerca de casa. Este departamento de 56 m² totales, ubicado en Viana 967, ofrece una alternativa para vivienda propia o para evaluar como inversión.\n\nSituado en el primer piso, cuenta con dos dormitorios luminosos y un baño completo. Su ubicación permite organizar la rutina con facilidad y acceder caminando a distintos servicios del centro.\n\nEl edificio dispone de piscina, quinchos, gimnasio equipado, sala multiuso y lavandería. Sus áreas verdes y juegos infantiles complementan los espacios de recreación, mientras que la conserjería funciona las 24 horas.\n\nCercano al Terminal de Buses, centros comerciales, bancos y transporte urbano, combina una ubicación céntrica con variadas instalaciones dentro del edificio. Se permiten mascotas y la unidad no cuenta con estacionamiento ni bodega.\n\nContacta a Soto Frau Propiedades para recibir más información y coordinar una visita."
+  ],
+  "fotos": [
+    "/propiedades/70/1-930c0be3-1d35-4f2f-8e0a-c191b51f0f1f.jpeg",
+    "/propiedades/70/2-e27010c8-eaad-4308-81db-fde2260357fb.jpeg",
+    "/propiedades/70/3-a7a3f13c-2cac-47de-b874-e20ea94d477b.jpeg",
+    "/propiedades/70/4-eb2c6081-5362-4056-9cfd-86bb3974941a.jpeg",
+    "/propiedades/70/5-2cf1c5d1-9c6a-4bcd-a8eb-9b79b7680686.jpeg",
+    "/propiedades/70/6-88b71b9c-4728-4327-bdee-b498e880a352.jpeg",
+    "/propiedades/70/7-25cbdd9f-add3-4a18-b1f1-550020f12b37.jpeg",
+    "/propiedades/70/8-789c0043-532a-4378-86b7-df162d3b5ccb.jpeg",
+    "/propiedades/70/9-7eadf8f5-6762-473c-9d5d-37dfa56a41fc.jpeg"
+  ],
+  "direccion": "Viana 967.",
+  "requisitos": [],
+  "whatsapp": "Hola, vi en Soto Frau Propiedades el departamento en venta en Viana 967, centro de Viña del Mar, de 56 m² y 2 dormitorios. Me gustaría conocer su precio y coordinar una visita.",
+  "banos": 1,
+  "imagen": "/propiedades/70/1-930c0be3-1d35-4f2f-8e0a-c191b51f0f1f.jpeg",
+  "tipoPropiedad": "Departamento",
+  "publicada": true,
+  "piso": "Piso 1.",
+  "operacion": "Venta",
+  "dormitorios": 2,
+  "titulo": "Departamento en venta en Viana, centro de Viña del Mar · 2 dormitorios, 56 m² y completas áreas comunes",
+  "id": 70,
+  "estadoTexto": "Disponible",
+  "ubicacion": "Centro · Viña del Mar.",
+  "conectividad": [
+    "📍 Ubicado en Viana 967, centro de Viña del Mar.",
+    "🚌 Cercano al Terminal de Buses y transporte urbano.",
+    "🛍️ Cercano a centros comerciales y comercio.",
+    "🏦 Acceso a bancos y servicios.",
+    "🍽️ Próximo a la oferta gastronómica del centro."
+  ]
+}
