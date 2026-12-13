@@ -1,0 +1,58 @@
+{
+  "superficie": "50 m².",
+  "orientacion": "Poniente.",
+  "estado": "disponible",
+  "precio": "$590.000 mensuales.",
+  "gastosComunes": "GGCC incluidos.",
+  "caracteristicas": [
+    "✨ Departamento remodelado.",
+    "🛏️ 2 dormitorios.",
+    "🚿 1 baño amplio.",
+    "🧺 Conexión para lavadora en el baño.",
+    "📐 Superficie informada de 50 m².",
+    "🏢 Ubicado en el tercer piso.",
+    "☀️ Orientación poniente.",
+    "🪟 Ventanas con doble vidrio.",
+    "🏠 Se arrienda sin amoblar.",
+    "Sin estacionamiento ni bodega.",
+    "🚫 No se aceptan mascotas."
+  ],
+  "descripcion": [
+    "Vive en pleno centro de Viña del Mar, con comercio, servicios y transporte a pocos pasos. Este departamento remodelado en Etchevers 229 ofrece una distribución funcional y un canon mensual de $590.000 con gastos comunes incluidos.\n\nCuenta con 50 m², dos dormitorios y un baño amplio con conexión para lavadora. Está ubicado en el tercer piso, tiene orientación poniente y ventanas con doble vidrio. Se arrienda sin amoblar, para que puedas adaptar sus espacios a tu estilo.\n\nEl edificio dispone de ascensor, rampa de acceso, conserjería y control de acceso las 24 horas, complementando la comodidad de una ubicación céntrica.\n\nEl valor mensual incluye gastos comunes, seguro EECC y cuota extraordinaria. Una alternativa práctica para quienes buscan tener cerca los servicios de la ciudad y desplazarse en transporte público.\n\nContacta a Soto Frau Propiedades para conocer las condiciones y coordinar una visita."
+  ],
+  "fotos": [
+    "/propiedades/67/1-c625754e-b1a1-4b43-93eb-63dfc596912a.jpg",
+    "/propiedades/67/2-a9e02e61-a22a-4355-9721-aa9eff34b070.jpg",
+    "/propiedades/67/3-58877f6a-65cd-4c64-92c4-466b70788a7b.jpg",
+    "/propiedades/67/4-ce00cc28-a334-45b8-9693-4bc8a6a8cc0d.jpg",
+    "/propiedades/67/5-9cf7eb3c-7a59-47f2-9921-35b28b91a96f.jpg",
+    "/propiedades/67/6-82fc2f76-5b3b-4ca7-a8c7-b1c4e5678a8c.jpg",
+    "/propiedades/67/7-24896d2e-1974-4a45-bb97-7ec4db624150.jpg",
+    "/propiedades/67/8-81f8c19e-23f1-4b50-bf21-bd2b2303ecd4.jpg",
+    "/propiedades/67/9-e0efbb89-ee0d-4c66-ae4f-1656cc6177d6.jpg",
+    "/propiedades/67/10-0a7d23e2-fbf9-46b0-aed9-5e89d8ccd55c.jpg"
+  ],
+  "direccion": "Etchevers 229.",
+  "requisitos": [
+    "Ingresos líquidos mensuales mínimos de $1.770.000, equivalentes a tres veces el canon.  Contrato de trabajo.  Tres últimas liquidaciones de sueldo.  Certificado DICOM."
+  ],
+  "whatsapp": "Hola, vi en Soto Frau Propiedades el departamento remodelado en arriendo en Etchevers 229, centro de Viña del Mar, por $590.000 mensuales con gastos comunes incluidos, de 2 dormitorios y 50 m². Me gustaría recibir más información y coordinar una visita.",
+  "banos": 1,
+  "imagen": "/propiedades/67/1-c625754e-b1a1-4b43-93eb-63dfc596912a.jpg",
+  "tipoPropiedad": "Departamento",
+  "publicada": true,
+  "piso": "Piso 3.",
+  "operacion": "Arriendo",
+  "dormitorios": 2,
+  "titulo": "Departamento remodelado en arriendo en el centro de Viña del Mar · 2 dormitorios y gastos comunes incluidos",
+  "id": 67,
+  "mascotas": "Permitidas",
+  "estadoTexto": "Disponible",
+  "ubicacion": "Centro · Viña del Mar.",
+  "totalMensual": "$590.000, incluyendo arriendo, gastos comunes, seguro EECC y cuota extraordinaria.",
+  "conectividad": [
+    "📍 Ubicado en Etchevers 229, en el centro de Viña del Mar.",
+    "🛍️ Comercio y servicios a pocos pasos.",
+    "🚌 Acceso cercano a transporte público."
+  ]
+}
