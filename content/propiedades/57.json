@@ -43,7 +43,7 @@
   "banos": 1,
   "imagen": "/propiedades/57/1.jpeg",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Primer piso.",
   "operacion": "Arriendo",
   "dormitorios": 2,
