@@ -53,7 +53,7 @@
   "banos": 3,
   "imagen": "/propiedades/58/1.webp",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "9",
   "operacion": "Arriendo",
   "dormitorios": 3,
