@@ -1,0 +1,65 @@
+{
+  "superficie": "70 m² totales: 60 m² útiles y 10 m² de terraza.",
+  "areasComunes": [
+    "💪 Gimnasio.",
+    "🧺 Lavandería.",
+    "🎉 Salón multiuso."
+  ],
+  "estado": "disponible",
+  "precio": "$650.000 mensuales.",
+  "gastosComunes": "$140.000 mensuales, incluyen agua caliente.",
+  "caracteristicas": [
+    "🛋️ Departamento completamente amoblado.",
+    "🛏️ 2 dormitorios.",
+    "🚿 2 baños.",
+    "📐 70 m² totales: 60 m² útiles y 10 m² de terraza.",
+    "🌤️ Terraza de 10 m².",
+    "🍳 Cocina completamente equipada.",
+    "📺 2 televisores.",
+    "🌐 Conexión de fibra óptica.",
+    "🚗 1 estacionamiento subterráneo.",
+    "Sin bodega.",
+    "🚫 No se aceptan mascotas."
+  ],
+  "descripcion": [
+    "Instálate en el centro de Viña del Mar con la comodidad de un departamento completamente amoblado. Ubicado en Viana 837, ofrece arriendo de marzo a diciembre y una ubicación práctica para estudiantes universitarios y profesionales que buscan tener cerca transporte, comercio y servicios.\n\nCuenta con 70 m² totales, distribuidos en 60 m² útiles y una terraza de 10 m². Dispone de dos dormitorios, dos baños y living-comedor amoblado, con espacios para descansar, compartir y organizar tu rutina.\n\nLa cocina está completamente equipada. Además, incluye dos televisores, conexión de fibra óptica y un estacionamiento subterráneo.\n\nEl edificio cuenta con gimnasio, lavandería y salón multiuso, además de ascensores, conserjería y seguridad las 24 horas.\n\nCon universidades, supermercados y transporte público cercanos, es una alternativa cómoda para vivir durante el período de marzo a diciembre. Contacta a Soto Frau Propiedades para conocer las fechas disponibles y coordinar una visita."
+  ],
+  "fotos": [
+    "/propiedades/68/1-f889fa53-2266-4c0f-ad17-da83eb11abe7.jpg",
+    "/propiedades/68/2-135dd6f5-b97c-41c4-86cd-6edb29c53c05.jpg",
+    "/propiedades/68/3-9be4188b-c043-47d8-9ce0-2bd1e4927858.jpg",
+    "/propiedades/68/4-c1d67411-c34a-4866-b366-7d0e7754bab0.jpg",
+    "/propiedades/68/5-185acb55-8d5d-4438-a436-b003981c995b.jpg",
+    "/propiedades/68/6-07d3569f-8e50-4856-aac0-0c8b84accab0.jpg",
+    "/propiedades/68/7-fefd9570-3239-4c8f-96d3-8a961f912607.jpg",
+    "/propiedades/68/8-138a998e-a845-41bf-ae1a-c858a8ca85a7.jpg",
+    "/propiedades/68/9-abf5d1c8-06c8-4cf3-ad21-3d3c16968cb6.jpg",
+    "/propiedades/68/10-0eb1887d-45a5-4265-9263-febafec29612.jpg"
+  ],
+  "direccion": "Viana 837.",
+  "requisitos": [
+    "Renta mensual acreditable desde $1.950.000, equivalente a tres veces el canon.  Contrato de trabajo.  Tres últimas liquidaciones de sueldo.  Certificado DICOM."
+  ],
+  "whatsapp": "Hola, vi en Soto Frau Propiedades el departamento amoblado en arriendo de marzo a diciembre en Viana 837, Viña del Mar, por $650.000 mensuales más gastos comunes, con 2 dormitorios, 2 baños, terraza y estacionamiento subterráneo. Me gustaría consultar las fechas disponibles y coordinar una visita.",
+  "estacionamientos": 1,
+  "banos": 2,
+  "imagen": "/propiedades/68/1-f889fa53-2266-4c0f-ad17-da83eb11abe7.jpg",
+  "tipoPropiedad": "Departamento",
+  "publicada": true,
+  "operacion": "Arriendo",
+  "dormitorios": 2,
+  "titulo": "Departamento amoblado en arriendo de marzo a diciembre en Viña Centro · 2 dormitorios, 2 baños, terraza y estacionamiento",
+  "id": 68,
+  "mascotas": "No permitidas",
+  "estadoTexto": "Disponible",
+  "ubicacion": "Centro · Viña del Mar.",
+  "totalMensual": "$790.000, incluyendo arriendo y gastos comunes.",
+  "conectividad": [
+    "📍 Ubicado en Viana 837, centro de Viña del Mar.",
+    "🎓 Cercano a universidades.",
+    "🚇 Buena conectividad con Metro.",
+    "🛒 Cercano a supermercados y centros comerciales.",
+    "🛍️ Acceso a comercio y servicios.",
+    "🚌 Transporte público cercano."
+  ]
+}
