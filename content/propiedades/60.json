@@ -44,7 +44,7 @@
   "banos": 2,
   "imagen": "/propiedades/60/1-a82de074-758b-4824-9fac-3ace5a977386.jpeg",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 8.",
   "operacion": "Arriendo",
   "dormitorios": 3,
