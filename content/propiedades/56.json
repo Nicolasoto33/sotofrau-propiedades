@@ -1,6 +1,6 @@
 {
   "superficie": "60 m² aprox.",
-  "estado": "disponible",
+  "estado": "gestionada",
   "precio": "$450.000 mensuales.",
   "gastosComunes": "$100.000 mensuales aprox.",
   "caracteristicas": [
@@ -43,7 +43,7 @@
   "dormitorios": 3,
   "titulo": "Departamento en arriendo a precio rebajado en Viña Centro · 3 dormitorios y 60 m² aprox.",
   "id": 56,
-  "estadoTexto": "Disponible",
+  "estadoTexto": "Arrendada",
   "ubicacion": "Viña Centro · Viña del Mar.",
   "totalMensual": "$550.000 aprox., incluyendo arriendo y gastos comunes.",
   "conectividad": [
