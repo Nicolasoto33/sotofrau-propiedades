@@ -1,0 +1,71 @@
+{
+  "superficie": "85 m² totales. Terraza de 6 m².",
+  "orientacion": "Norte",
+  "areasComunes": [
+    "🏊 Piscina exterior.",
+    "🔥 Quinchos panorámicos.",
+    "🎉 Salón de eventos.",
+    "🧺 Lavandería.",
+    "🚲 Bicicletero.",
+    "🚗 Estacionamientos de visita."
+  ],
+  "estado": "disponible",
+  "precio": "$700.000 mensuales.",
+  "gastosComunes": "$200.000 mensuales aprox.",
+  "caracteristicas": [
+    "🛏️ 3 dormitorios con clósets.",
+    "🚿 2 baños completos, uno en suite en el dormitorio principal.",
+    "📐 85 m² totales.",
+    "🏢 Ubicado en el piso 12.",
+    "🌿 Terraza de 6 m² con vista despejada.",
+    "🛋️ Amplio living-comedor.",
+    "🍳 Cocina independiente equipada con horno, encimera y campana.",
+    "🧺 Espacio para lavadora.",
+    "🏠 Se arrienda sin amoblar.",
+    "🚗 1 estacionamiento techado.",
+    "📦 1 bodega.",
+    "🐾 Se aceptan mascotas."
+  ],
+  "bodegas": 1,
+  "descripcion": [
+    "Amplitud, luz natural y buena conectividad en el sector Álvarez de Viña del Mar. Este departamento de 85 m² totales, ubicado en el piso 12, ofrece espacios cómodos y una terraza de 6 m² con vista despejada.\n\nCuenta con tres dormitorios con clósets y dos baños completos, uno de ellos en suite en el dormitorio principal. Su amplio living-comedor permite organizar espacios para descansar y compartir, mientras que la terraza complementa la vida interior con un ambiente al aire libre.\n\nLa cocina independiente está equipada con horno, encimera y campana, y dispone de espacio para lavadora. Se arrienda sin amoblar e incluye un estacionamiento techado y una bodega. Además, se aceptan mascotas.\n\nEl edificio cuenta con piscina exterior, quinchos panorámicos, salón de eventos, lavandería y bicicletero, junto con conserjería las 24 horas y estacionamientos de visita.\n\nSu ubicación en Álvarez 1802 ofrece conectividad con las estaciones Hospital y Chorrillos, acceso al Troncal Urbano y cercanía a supermercados, colegios, universidades y servicios. Disponible desde el 15 de diciembre. Contacta a Soto Frau Propiedades y coordina tu visita."
+  ],
+  "fotos": [
+    "/propiedades/66/1-9a7b4b80-1e06-41d2-a3d1-314a179c1c92.jpg",
+    "/propiedades/66/2-f6892122-1831-4a97-8d30-6d8a310883e7.jpg",
+    "/propiedades/66/3-f01235e9-9fae-4df1-aad2-be62a94e7844.jpg",
+    "/propiedades/66/4-55df4bd8-4a32-499f-9ae8-3e8b866d3216.jpg",
+    "/propiedades/66/5-684fe1b1-0bfa-4879-9d18-d8cc5d9425f3.jpg",
+    "/propiedades/66/6-641a4294-41d2-4698-b155-f6ed7625475f.jpg",
+    "/propiedades/66/7-7a7bef2f-8d20-4035-830b-890284006c0a.jpg",
+    "/propiedades/66/8-865a604d-db7e-4b3d-a59f-584532be19e7.jpg",
+    "/propiedades/66/9-7e9ed5dd-1cbb-4f22-9687-e249482e46bb.jpg"
+  ],
+  "direccion": "Álvarez 1802.",
+  "requisitos": [
+    "Ingresos líquidos mensuales acreditables desde $2.100.000, equivalentes a tres veces el canon.  Contrato de trabajo.  Tres últimas liquidaciones de sueldo.  Certificado DICOM."
+  ],
+  "whatsapp": "Hola, vi en Soto Frau Propiedades el departamento en arriendo en Álvarez 1802, Viña del Mar, por $700.000 mensuales más gastos comunes, con 3 dormitorios, 2 baños, terraza, estacionamiento techado y bodega. Me gustaría recibir más información y coordinar una visita.",
+  "estacionamientos": 1,
+  "banos": 2,
+  "imagen": "/propiedades/66/1-9a7b4b80-1e06-41d2-a3d1-314a179c1c92.jpg",
+  "tipoPropiedad": "Departamento",
+  "publicada": true,
+  "piso": "Piso 12.",
+  "operacion": "Arriendo",
+  "dormitorios": 3,
+  "titulo": "Departamento en arriendo en Álvarez, Viña del Mar · 3 dormitorios, 2 baños, terraza, estacionamiento techado y bodega",
+  "id": 66,
+  "mascotas": "Permitidas",
+  "estadoTexto": "Disponible",
+  "ubicacion": "Sector Álvarez · Viña del Mar.",
+  "totalMensual": "$900.000 aprox., incluyendo arriendo y gastos comunes.",
+  "conectividad": [
+    "📍 Ubicado en Álvarez 1802, Viña del Mar.",
+    "🚇 Conectividad con las estaciones Hospital y Chorrillos.",
+    "🛒 Cercano a supermercados y comercio.",
+    "🎓 Cercano a colegios y universidades.",
+    "🛍️ Acceso a servicios.",
+    "🚌 Conexión con el Troncal Urbano y el centro de Viña del Mar."
+  ]
+}
