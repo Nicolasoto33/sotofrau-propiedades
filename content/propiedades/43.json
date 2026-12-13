@@ -45,7 +45,7 @@
   "banos": 2,
   "imagen": "/propiedades/43/1.png",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "operacion": "Venta",
   "dormitorios": 2,
   "titulo": "Departamento en venta con vista al mar en Costa de Montemar, Concón · 2 dormitorios en suite, amplia terraza, estacionamiento y bodega",
