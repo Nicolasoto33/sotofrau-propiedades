@@ -1,0 +1,49 @@
+{
+  "areasComunes": [
+    "💪 Gimnasio.",
+    "🎬 Sala de cine.",
+    "🧺 Lavandería.",
+    "🔥 Quincho.",
+    "🌳 Áreas comunes."
+  ],
+  "estado": "gestionada",
+  "precio": "$470.000 mensuales.",
+  "gastosComunes": "GGCC incluidos.",
+  "caracteristicas": [
+    "🛏️ 1 dormitorio.",
+    "🚿 1 baño.",
+    "🛋️ Departamento amoblado.",
+    "📦 1 bodega."
+  ],
+  "bodegas": 1,
+  "descripcion": [
+    "Departamento arrendado por Soto Frau Propiedades en Cerro Los Placeres, Valparaíso. Ubicado en Irene Morales 664, combina un entorno residencial tranquilo con locomoción a la puerta y cercanía a la Universidad Técnica Federico Santa María.\n\nCuenta con un dormitorio, un baño y bodega. Se ofreció amoblado para arriendo año corrido, con gastos comunes incluidos en el canon mensual de $470.000.\n\nEl edificio dispone de gimnasio, sala de cine, lavandería, quincho y áreas comunes, además de control de acceso las 24 horas.\n\nEsta propiedad ya fue arrendada. Si buscas una alternativa similar, contáctanos para conocer otras opciones."
+  ],
+  "fotos": [
+    "/propiedades/63/1-76543b86-1157-467c-b9e4-075de255997d.jpg",
+    "/propiedades/63/2-080c706b-f7b8-4483-94be-533f58e2472b.jpg",
+    "/propiedades/63/3-7e20f349-1923-4a0b-9950-947363bc05ce.jpg",
+    "/propiedades/63/4-008de385-ca07-4ec1-bdf6-218e5c8fef9e.jpg",
+    "/propiedades/63/5-dda317a6-f4c1-405a-8e3b-5027e24b500b.jpg",
+    "/propiedades/63/6-5aad542b-eb89-421d-b5cc-2ac8770da8f8.jpg"
+  ],
+  "direccion": "Irene Morales 664.",
+  "whatsapp": "Hola, vi en Soto Frau Propiedades el departamento amoblado de 1 dormitorio en Los Placeres, Valparaíso, publicado en $470.000 mensuales con gastos comunes incluidos. Entiendo que ya está arrendado y me gustaría conocer alternativas similares y coordinar una visita a alguna disponible.",
+  "estacionamientos": 0,
+  "banos": 1,
+  "imagen": "/propiedades/63/1-76543b86-1157-467c-b9e4-075de255997d.jpg",
+  "tipoPropiedad": "Departamento",
+  "publicada": true,
+  "operacion": "Arriendo",
+  "dormitorios": 1,
+  "titulo": "Departamento amoblado en Los Placeres, Valparaíso · 1 dormitorio y bodega ",
+  "id": 63,
+  "estadoTexto": "Arrendada",
+  "ubicacion": "Cerro Los Placeres · Valparaíso.",
+  "totalMensual": "$470.000, incluyendo arriendo y gastos comunes.",
+  "conectividad": [
+    "🎓 A cuatro cuadras de la Universidad Técnica Federico Santa María.",
+    "🚌 Locomoción a la puerta.",
+    "📍 Ubicado en un sector residencial tranquilo de Cerro Los Placeres."
+  ]
+}
