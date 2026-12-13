@@ -41,7 +41,7 @@
   "banos": 1,
   "imagen": "/propiedades/54/2.png",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 16",
   "operacion": "Venta",
   "dormitorios": 3,
