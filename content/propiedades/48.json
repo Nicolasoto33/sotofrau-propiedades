@@ -54,7 +54,7 @@
   "banos": 2,
   "imagen": "/propiedades/48/1.jpeg",
   "tipoPropiedad": "Departamento",
-  "publicada": true,
+  "publicada": false,
   "piso": "Piso 7",
   "operacion": "Arriendo",
   "dormitorios": 2,
